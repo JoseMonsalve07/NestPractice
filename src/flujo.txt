@@ -1,0 +1,11 @@
+Cliente HTTP
+   ↓
+cats.controller.ts
+   ↓
+create-cat.dto.ts (valida/estructura el body)
+   ↓
+cats.service.ts
+   ↓
+cat.entity.ts (si se usa ORM)
+   ↓
+cats.module.ts (conecta todo)
